@@ -1,0 +1,73 @@
+2026-03-02 14:05:32.620 +07:00 [INF] User profile is available. Using 'C:\Users\vieth\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-03-02 14:05:32.709 +07:00 [INF] Now listening on: http://localhost:5101
+2026-03-02 14:05:32.711 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-02 14:05:32.712 +07:00 [INF] Hosting environment: Development
+2026-03-02 14:05:32.712 +07:00 [INF] Content root path: C:\Users\vieth\Documents\userapi\UsermanagementAPI.API
+2026-03-02 14:05:41.731 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5101/ - null null
+2026-03-02 14:05:41.763 +07:00 [WRN] Failed to determine the https port for redirect.
+2026-03-02 14:05:41.792 +07:00 [INF] Executing endpoint 'HTTP: GET /'
+2026-03-02 14:05:41.793 +07:00 [INF] Executed endpoint 'HTTP: GET /'
+2026-03-02 14:05:41.796 +07:00 [INF] HTTP GET / responded 302 in 29.9719 ms
+2026-03-02 14:05:41.800 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5101/ - 302 0 null 69.968ms
+2026-03-02 14:05:41.804 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5101/swagger - null null
+2026-03-02 14:05:41.807 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5101/swagger - 301 0 null 3.6918ms
+2026-03-02 14:05:41.809 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5101/swagger/index.html - null null
+2026-03-02 14:05:41.855 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5101/swagger/index.html - 200 null text/html;charset=utf-8 45.1316ms
+2026-03-02 14:05:41.865 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5101/swagger/swagger-ui.css - null null
+2026-03-02 14:05:41.865 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5101/swagger/index.css - null null
+2026-03-02 14:05:41.866 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5101/swagger/swagger-ui-bundle.js - null null
+2026-03-02 14:05:41.867 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5101/swagger/swagger-ui-standalone-preset.js - null null
+2026-03-02 14:05:41.867 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5101/swagger/index.js - null null
+2026-03-02 14:05:41.874 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5101/swagger/index.js - 200 null application/javascript;charset=utf-8 6.9302ms
+2026-03-02 14:05:41.877 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5101/swagger/index.css - 200 152 text/css 11.3774ms
+2026-03-02 14:05:41.877 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5101/swagger/swagger-ui.css - 200 26248 text/css 12.139ms
+2026-03-02 14:05:41.884 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5101/swagger/swagger-ui-standalone-preset.js - 200 76581 text/javascript 17.2262ms
+2026-03-02 14:05:41.884 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5101/swagger/swagger-ui-bundle.js - 200 416963 text/javascript 18.1002ms
+2026-03-02 14:05:42.082 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5101/swagger/v1/swagger.json - null null
+2026-03-02 14:05:42.192 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5101/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 110.779ms
+2026-03-02 14:06:04.669 +07:00 [INF] Request starting HTTP/1.1 POST http://localhost:5101/api/Auth/login - application/json 45
+2026-03-02 14:06:04.674 +07:00 [INF] Executing endpoint 'UserManagementAPI.API.Controllers.AuthController.Login (UserManagementAPI.API)'
+2026-03-02 14:06:04.695 +07:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(UserManagementAPI.Application.DTOs.LoginRequest) on controller UserManagementAPI.API.Controllers.AuthController (UserManagementAPI.API).
+2026-03-02 14:06:05.558 +07:00 [INF] Executed DbCommand (32ms) [Parameters=[@email='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Email] = @email
+2026-03-02 14:06:05.953 +07:00 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-03-02 14:06:05.961 +07:00 [INF] Executed action UserManagementAPI.API.Controllers.AuthController.Login (UserManagementAPI.API) in 1262.0433ms
+2026-03-02 14:06:05.962 +07:00 [INF] Executed endpoint 'UserManagementAPI.API.Controllers.AuthController.Login (UserManagementAPI.API)'
+2026-03-02 14:06:05.963 +07:00 [INF] HTTP POST /api/Auth/login responded 200 in 1290.5030 ms
+2026-03-02 14:06:05.968 +07:00 [INF] Request finished HTTP/1.1 POST http://localhost:5101/api/Auth/login - 200 null application/json; charset=utf-8 1299.1252ms
+2026-03-02 14:06:20.411 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5101/api/Users/1 - null null
+2026-03-02 14:06:20.449 +07:00 [INF] Executing endpoint 'UserManagementAPI.API.Controllers.UsersController.GetUser (UserManagementAPI.API)'
+2026-03-02 14:06:20.455 +07:00 [INF] Route matched with {action = "GetUser", controller = "Users"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetUser(Int32) on controller UserManagementAPI.API.Controllers.UsersController (UserManagementAPI.API).
+2026-03-02 14:06:20.465 +07:00 [INF] Executed action UserManagementAPI.API.Controllers.UsersController.GetUser (UserManagementAPI.API) in 8.844ms
+2026-03-02 14:06:20.466 +07:00 [INF] Executed endpoint 'UserManagementAPI.API.Controllers.UsersController.GetUser (UserManagementAPI.API)'
+2026-03-02 14:06:20.468 +07:00 [ERR] HTTP GET /api/Users/1 responded 500 in 54.8605 ms
+2026-03-02 14:06:20.469 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5101/api/Users/1 - 500 null application/json; charset=utf-8 58.4025ms
+2026-03-02 14:07:02.106 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5101/api/Users/1 - null null
+2026-03-02 14:07:02.109 +07:00 [INF] Executing endpoint 'UserManagementAPI.API.Controllers.UsersController.GetUser (UserManagementAPI.API)'
+2026-03-02 14:07:02.110 +07:00 [INF] Route matched with {action = "GetUser", controller = "Users"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetUser(Int32) on controller UserManagementAPI.API.Controllers.UsersController (UserManagementAPI.API).
+2026-03-02 14:07:02.116 +07:00 [INF] Executed action UserManagementAPI.API.Controllers.UsersController.GetUser (UserManagementAPI.API) in 4.7089ms
+2026-03-02 14:07:02.117 +07:00 [INF] Executed endpoint 'UserManagementAPI.API.Controllers.UsersController.GetUser (UserManagementAPI.API)'
+2026-03-02 14:07:02.118 +07:00 [ERR] HTTP GET /api/Users/1 responded 500 in 9.8707 ms
+2026-03-02 14:07:02.119 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5101/api/Users/1 - 500 null application/json; charset=utf-8 12.972ms
+2026-03-02 14:09:58.203 +07:00 [INF] Application is shutting down...
+2026-03-02 14:14:25.782 +07:00 [INF] User profile is available. Using 'C:\Users\vieth\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-03-02 14:14:25.865 +07:00 [INF] Now listening on: http://localhost:5101
+2026-03-02 14:14:25.867 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-02 14:14:25.868 +07:00 [INF] Hosting environment: Development
+2026-03-02 14:14:25.868 +07:00 [INF] Content root path: C:\Users\vieth\Documents\userapi\UsermanagementAPI.API
+2026-03-02 14:14:32.907 +07:00 [INF] Request starting HTTP/1.1 GET http://localhost:5101/api/Users/1 - null null
+2026-03-02 14:14:32.942 +07:00 [WRN] Failed to determine the https port for redirect.
+2026-03-02 14:14:33.018 +07:00 [INF] Executing endpoint 'UserManagementAPI.API.Controllers.UsersController.GetUser (UserManagementAPI.API)'
+2026-03-02 14:14:33.035 +07:00 [INF] Route matched with {action = "GetUser", controller = "Users"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetUser(Int32) on controller UserManagementAPI.API.Controllers.UsersController (UserManagementAPI.API).
+2026-03-02 14:14:33.417 +07:00 [WRN] You do not have a valid license key for the Lucky Penny software AutoMapper. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license.
+2026-03-02 14:14:34.088 +07:00 [INF] Executed DbCommand (32ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[PasswordHash], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Id] = @p
+2026-03-02 14:14:34.156 +07:00 [INF] Executing OkObjectResult, writing value of type 'UserDto'.
+2026-03-02 14:14:34.171 +07:00 [INF] Executed action UserManagementAPI.API.Controllers.UsersController.GetUser (UserManagementAPI.API) in 1130.6478ms
+2026-03-02 14:14:34.172 +07:00 [INF] Executed endpoint 'UserManagementAPI.API.Controllers.UsersController.GetUser (UserManagementAPI.API)'
+2026-03-02 14:14:34.175 +07:00 [INF] HTTP GET /api/Users/1 responded 200 in 1229.8845 ms
+2026-03-02 14:14:34.182 +07:00 [INF] Request finished HTTP/1.1 GET http://localhost:5101/api/Users/1 - 200 null application/json; charset=utf-8 1276.0515ms

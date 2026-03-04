@@ -1,0 +1,15 @@
+C:\Users\vieth\Documents\userapi\UserManagementAPI.Application\bin\Debug\net10.0\UserManagementAPI.Application.deps.json
+C:\Users\vieth\Documents\userapi\UserManagementAPI.Application\bin\Debug\net10.0\UserManagementAPI.Application.dll
+C:\Users\vieth\Documents\userapi\UserManagementAPI.Application\bin\Debug\net10.0\UserManagementAPI.Application.pdb
+C:\Users\vieth\Documents\userapi\UserManagementAPI.Application\bin\Debug\net10.0\UserManagementAPI.Domain.dll
+C:\Users\vieth\Documents\userapi\UserManagementAPI.Application\bin\Debug\net10.0\UserManagementAPI.Domain.pdb
+C:\Users\vieth\Documents\userapi\UserManagementAPI.Application\obj\Debug\net10.0\UserManagementAPI.Application.csproj.AssemblyReference.cache
+C:\Users\vieth\Documents\userapi\UserManagementAPI.Application\obj\Debug\net10.0\UserManagementAPI.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vieth\Documents\userapi\UserManagementAPI.Application\obj\Debug\net10.0\UserManagementAPI.Application.AssemblyInfoInputs.cache
+C:\Users\vieth\Documents\userapi\UserManagementAPI.Application\obj\Debug\net10.0\UserManagementAPI.Application.AssemblyInfo.cs
+C:\Users\vieth\Documents\userapi\UserManagementAPI.Application\obj\Debug\net10.0\UserManagementAPI.Application.csproj.CoreCompileInputs.cache
+C:\Users\vieth\Documents\userapi\UserManagementAPI.Application\obj\Debug\net10.0\UserMana.0D98F122.Up2Date
+C:\Users\vieth\Documents\userapi\UserManagementAPI.Application\obj\Debug\net10.0\UserManagementAPI.Application.dll
+C:\Users\vieth\Documents\userapi\UserManagementAPI.Application\obj\Debug\net10.0\refint\UserManagementAPI.Application.dll
+C:\Users\vieth\Documents\userapi\UserManagementAPI.Application\obj\Debug\net10.0\UserManagementAPI.Application.pdb
+C:\Users\vieth\Documents\userapi\UserManagementAPI.Application\obj\Debug\net10.0\ref\UserManagementAPI.Application.dll
